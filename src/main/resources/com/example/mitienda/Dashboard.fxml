@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="720.0" prefWidth="1080.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.mitienda.Dashboard">
+   <left>
+      <VBox prefHeight="720.0" prefWidth="220.0" spacing="20.0" styleClass="sidebar" BorderPane.alignment="CENTER">
+         <children>
+            <Label styleClass="sidebar-title" text="MI TIENDA">
+               <font>
+                  <Font size="24.0" />
+               </font></Label>
+            <Separator prefWidth="200.0" />
+            <Label fx:id="lblUsuario" styleClass="sidebar-title" text="Usuario" />
+            <Label fx:id="lblRol" styleClass="sidebar-title" text="Rol" />
+            <Separator prefWidth="200.0" />
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" styleClass="btn-primary" text="Inicio" />
+            <Button layoutX="10.0" layoutY="27.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#mostrarProductos" styleClass="btn-secondary" text="Productos" />
+            <Button layoutX="10.0" layoutY="52.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Categorías" />
+            <Button layoutX="10.0" layoutY="77.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Clientes" />
+            <Button layoutX="10.0" layoutY="102.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Ventas" />
+            <Button layoutX="10.0" layoutY="127.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Reportes" />
+            <Button layoutX="10.0" layoutY="152.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Usuarios" />
+            <Separator prefWidth="200.0" />
+            <Button layoutX="10.0" layoutY="177.0" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Cerrar sesión" />
+         </children>
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane fx:id="contenedorCentral" prefHeight="720.0" prefWidth="1080.0" BorderPane.alignment="CENTER">
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding></AnchorPane>
+   </center>
+</BorderPane>

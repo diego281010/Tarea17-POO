@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER_LEFT" prefHeight="522.0" prefWidth="408.0" spacing="20.0" stylesheets="@style.css" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.mitienda.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Label prefHeight="68.0" prefWidth="363.0" text="MiTienda">
+         <font>
+            <Font size="36.0" />
+         </font>
+         <styleClass>
+            <String fx:value="sidebar-title" />
+            <String fx:value="sidebar" />
+         </styleClass>
+      </Label>
+      <Label text="Sistema de Ventas" textFill="#0000004d" />
+      <Label styleClass="page-title" text="Iniciar sesión">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Label text="Usuario" textFill="#0000004d" />
+      <TextField fx:id="txtUsuario" promptText="Ej: admin" />
+      <Label layoutX="452.0" layoutY="351.0" text="Contraseña" textFill="#0000004d" />
+      <PasswordField fx:id="txtPassword" promptText="********" />
+      <Label layoutX="30.0" layoutY="310.0" text="Rol" textFill="#0000004d" />
+      <ComboBox fx:id="cbRol" prefWidth="150.0" promptText="-Seleccionar-">
+         <styleClass>
+            <String fx:value="table-view" />
+            <String fx:value="combo-box" />
+         </styleClass>
+      </ComboBox>
+      <Button mnemonicParsing="false" onAction="#ingresar" prefHeight="55.0" prefWidth="363.0" text="Ingresar">
+         <styleClass>
+            <String fx:value="btn-success" />
+            <String fx:value="content" />
+         </styleClass>
+      </Button>
+      <Label fx:id="lblInfo" />
+   </children>
+</VBox>
